@@ -1,16 +1,13 @@
-# React + Vite
+# 01. Step Counter 
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+- A simple counter app I built with React and Vite to practice state management and form validation.
+# What it does
+- Custom Step Size: You can type in whatever number you want to add or subtract by, instead of just moving by 1.
 
-Currently, two official plugins are available:
+- Input Validation: Blocks negative numbers, +, -, and e characters so the counter doesn't break or show NaN.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Safe Fallback: If you clear the input box completely, clicking + or - defaults back to moving by 1 so you can easily backspace and type a new number.
+# Tech Used
+- React JS(useState Hook)
+- CSS
+- Vite
