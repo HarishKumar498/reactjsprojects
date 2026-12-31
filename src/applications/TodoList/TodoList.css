@@ -1,0 +1,153 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #161b26;
+  padding: 20px;
+}
+
+.container {
+  background-color: #1f2735;
+  width: 100%;
+  max-width: 420px;
+  padding: 28px 24px;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+  border: 1px solid #2d3748;
+  color: #f3f4f6;
+}
+
+.container h1 {
+  text-align: center;
+  font-size: 1.75rem;
+  margin-bottom: 20px;
+  letter-spacing: 0.5px;
+}
+
+/* Input + Add button row */
+.todoinput {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.todoinput input {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #374151;
+  background-color: #111827;
+  color: #f9fafb;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.todoinput input:focus {
+  border-color: #3b82f6;
+}
+
+.todoinput button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #3b82f6;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  white-space: nowrap;
+}
+
+.todoinput button:hover {
+  background-color: #2563eb;
+}
+
+/* Task list */
+.todolist {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.listview {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  background-color: #283244;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.listview:hover {
+  background-color: #313d52;
+}
+
+.listview input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #3b82f6;
+  cursor: pointer;
+}
+
+.listview span {
+  flex: 1;
+  font-size: 0.95rem;
+  word-break: break-word;
+  transition: opacity 0.2s;
+}
+
+.listview button {
+  background: transparent;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 4px 6px;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+
+.listview button:hover {
+  background-color: rgba(239, 68, 68, 0.2);
+}
+
+/* Footer count + Clear All */
+.container h4 {
+  text-align: center;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #9ca3af;
+  margin-bottom: 12px;
+}
+
+.container > button {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  background-color: transparent;
+  color: #f87171;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.container > button:hover {
+  background-color: #ef4444;
+  border-color: #ef4444;
+  color: #ffffff;
+}
